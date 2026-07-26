@@ -15,6 +15,5 @@ function hitungFactorial(n) {
 
 // === Pengujian (Test Case) ===
 let N = 3;
-console.log(`N = ${N}`);
-console.log(`Factorial = ${hitungFactorial(N)}`);
-// Output yang diharapkan: 6
+console.log(`Nilai N         = ${N}`);
+console.log(`Hasil Factorial = ${hitungFactorial(N)}`);

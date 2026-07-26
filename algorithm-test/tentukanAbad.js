@@ -10,7 +10,6 @@ function tentukanAbad(tahun) {
 
 // === Pengujian (Test Case) ===
 
-// Contoh 1
 let tahun1 = 1905;
 console.log(`Nilai tahun = ${tahun1}`);
 console.log(`Hasil abad  = ${tentukanAbad(tahun1)}`);
@@ -19,6 +18,5 @@ console.log('-------------------');
 
 // Contoh 2
 let tahun2 = 1700;
-console.log(`Nilai_tahun = ${tahun2}`);
-console.log(`Return_abad = ${tentukanAbad(tahun2)}`);
-// Output yang diharapkan: 17
+console.log(`Nilai tahun = ${tahun2}`);
+console.log(`Hasil abad  = ${tentukanAbad(tahun2)}`);
