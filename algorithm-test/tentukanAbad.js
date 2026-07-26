@@ -12,9 +12,10 @@ function tentukanAbad(tahun) {
 
 // Contoh 1
 let tahun1 = 1905;
-console.log(`Nilai_tahun = ${tahun1}`);
-console.log(`Return_abad = ${tentukanAbad(tahun1)}`);
-// Output yang diharapkan: 20
+console.log(`Nilai tahun = ${tahun1}`);
+console.log(`Hasil abad  = ${tentukanAbad(tahun1)}`);
+
+console.log('-------------------');
 
 // Contoh 2
 let tahun2 = 1700;
